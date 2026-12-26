@@ -1,8 +1,8 @@
 {
   "name": "BIMROCKET",
-  "version": "v1.0-alpha-15",
-  "revision": "r940",
+  "version": "v1.0-alpha-15.1",
+  "revision": "r950",
   "testUrl": "https://bim.santfeliu.cat",
-  "releaseDate": "2026-11-30",
+  "releaseDate": "2026-12-26",
   "mavenVersion": "1.0"
 }
